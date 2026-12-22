@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sicherheit · Security
+    url: https://github.com/Michael-codici/bring-me-sun-support/security/advisories/new
+    about: Sicherheitslücken privat melden. / Report vulnerabilities privately.

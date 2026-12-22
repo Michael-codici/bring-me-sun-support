@@ -1,0 +1,33 @@
+name: Fehler melden · Report a bug
+description: Ein Verhalten in der App funktioniert nicht wie erwartet. / Something in the app went wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Öffentlich sichtbar. Keine privaten Daten oder Sicherheitsprobleme posten.
+        This report will be public. Omit private data and security concerns.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Was hast du gemacht? / What steps did you take?
+      description: Zum Beispiel die Uhrzeit auf der Karte geändert. / For example, changed the time on the map.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Was ist passiert und was hattest du erwartet? / What happened and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Gerät und Browser / Device and browser
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Datenschutz / Privacy
+      options:
+        - label: Meine Angaben und Bilder enthalten keine privaten Daten. / My report and images contain no private information.
+          required: true

@@ -1,0 +1,23 @@
+name: Verbesserung anregen · Suggest an improvement
+description: Was würde dir beim Planen helfen? / What would make planning easier?
+labels: [enhancement]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: Wann fehlt dir die Funktion? / When would this help?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Wie könnte es besser funktionieren? / How could we improve the app?
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Datenschutz / Privacy
+      options:
+        - label: Ich kann diese Angaben öffentlich teilen. / I can share this information publicly.
+          required: true
